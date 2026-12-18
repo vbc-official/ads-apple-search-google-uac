@@ -1,0 +1,17 @@
+{
+  "name": "ads-apple-search-google-uac",
+  "displayName": "Tối ưu Apple Search Ads và Google App Campaigns tăng cài đặt",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ads-apple-search-google-uac",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tối ưu Apple Search Ads và Google App Campaigns tăng cài đặt - thiết lập và tối ưu chiến dịch quảng cáo ứng dụng di động trên Apple Search Ads (ASA) | AI Skill Quảng cáo Tăng trưởng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ads-apple-search-google-uac cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ads-apple-search-google-uac"
+  ]
+}
